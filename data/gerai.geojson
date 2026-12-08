@@ -437,6 +437,1317 @@
           -7.821203
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nom-node-5268450217",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken",
+        "alamat": "Gang Anugrah II, Wedomartani, Ngemplak",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "OpenStreetMap (Overpass API)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.412083,
+          -7.747126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nom-node-14426053101",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken",
+        "alamat": "Jalan Godean, Sendangarum, Minggir",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "OpenStreetMap (Overpass API)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.256988,
+          -7.759431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nom-way-319248166",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken",
+        "alamat": "Jalan Kapten Pierre Tendean, Wirobrajan",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "OpenStreetMap (Overpass API)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.351049,
+          -7.804038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nom-node-11496076893",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Niten Kasongan",
+        "alamat": "Jalan Bantul, Tirtonirmolo, Kasihan",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "OpenStreetMap (Overpass API)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.343601,
+          -7.848728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-babarsari-seturan",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Babarsari-Seturan",
+        "alamat": "Ruko Yadara 1, Jl. Babarsari, Tambak Bayan, Caturtunggal, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.41037,
+          -7.773983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-condongcatur",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Condongcatur",
+        "alamat": "Jl. Nusa Indah No. 214, Dero, Condongcatur, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.38982,
+          -7.761707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-anggajaya",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Anggajaya",
+        "alamat": "Jl. Anggajaya 2 No. 104A, Sanggrahan, Condongcatur, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.401136,
+          -7.748108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-sambilegi",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Sambilegi",
+        "alamat": "Jl. Anggrek No. 58, Sambilegi Kidul, Maguwoharjo, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.432326,
+          -7.783208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-krodan",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Krodan",
+        "alamat": "Jl. Krodan No. 9D, Krodan, Maguwoharjo, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "08:30 - 21:30",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.421726,
+          -7.757548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-kaliurang-dayu",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Kaliurang (Dayu)",
+        "alamat": "Jl. Kaliurang No. 18, Dayu, Sinduharjo, Ngaglik",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "06:30 - 21:30",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.398536,
+          -7.728862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-palagan",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Palagan",
+        "alamat": "Jl. Palagan Tentara Pelajar KM 8.8, Tegal Rejo, Sariharjo, Ngaglik",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "08:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.371678,
+          -7.750205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-besi",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Besi",
+        "alamat": "Karanglo, Sukoharjo, Ngaglik",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "08:30 - 21:30",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.420916,
+          -7.702633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-pasar-sleman",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Pasar Sleman",
+        "alamat": "Jl. Letkol Subadri No. 52, Triharjo, Sleman",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.335408,
+          -7.699116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-krikilan-berbah",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Krikilan Berbah",
+        "alamat": "Jl. Berbah-Krikilan No. 4, Krikilan, Tegaltirto, Berbah",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.441254,
+          -7.801195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-selomartani",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Selomartani",
+        "alamat": "Sidorejo, Demangan, Selomartani, Kalasan",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "08:00 - 21:30",
+        "sumber": "Google Maps (Plus Code)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.451359,
+          -7.730337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-tamanmartani",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Tamanmartani",
+        "alamat": "Jl. Timur Pasar Tulung, Sentono, Tamanmartani, Kalasan",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "08:00 - 22:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.482253,
+          -7.736339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-breksi",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Breksi",
+        "alamat": "Jl. Raya Piyungan - Prambanan No. 43, Potrojayan, Madurejo, Prambanan",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "10:00 - 22:00",
+        "sumber": "Google Maps (Plus Code)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.482859,
+          -7.787312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-mejing",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Mejing",
+        "alamat": "Jl. Sidoarum - Bantulan, Mejing Wetan, Ambarketawang, Gamping",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 22:00",
+        "sumber": "Google Maps (Plus Code)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.323234,
+          -7.785012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-kronggahan",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Kronggahan",
+        "alamat": "Jl. Kebon Agung, Kronggahan I No. 2, Trihanggo, Gamping",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.351331,
+          -7.740799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-kha-dahlan",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken KHA Dahlan",
+        "alamat": "Jl. KH. Ahmad Dahlan No. 41, Ngupasan, Gondomanan",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "08:00 - 22:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.363454,
+          -7.801329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-katamso",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Katamso",
+        "alamat": "Jl. Brigjen Katamso No. 61-67, Prawirodirjan, Gondomanan",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 22:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.369841,
+          -7.806796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-timoho",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Timoho",
+        "alamat": "Jl. Ipda Tut Harsono No. 53, Muja Muju, Umbulharjo",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.392897,
+          -7.794487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-pandeyan",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Pandeyan",
+        "alamat": "Jl. Pandeyan No. 5, Pandeyan, Umbulharjo",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.386868,
+          -7.812084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-maguwo-blok-o",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Maguwo Blok O",
+        "alamat": "Jl. Maguwo No. 119 Blok O, Karang Bendo, Banguntapan",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.416306,
+          -7.800526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-madukismo",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Madukismo",
+        "alamat": "Jl. Madukismo No. 8, Padokan Lor, Tirtonirmolo, Kasihan",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.344134,
+          -7.832459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-celep-sanden",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Celep Sanden",
+        "alamat": "Jl. Samas, Karang, Srigading, Sanden",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.278982,
+          -7.98218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-jalimbar",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Jalimbar",
+        "alamat": "Jl. Imogiri Barat, Sudimoro, Timbulharjo, Sewon",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.374565,
+          -7.870048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-wirokerten",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Wirokerten",
+        "alamat": "Jl. Imogiri Timur KM 7.5, Botokenceng, Wirokerten, Banguntapan",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.390042,
+          -7.855081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-sorowajan",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Sorowajan",
+        "alamat": "Jl. Sorowajan Baru No. 11, Tegal Tanda, Banguntapan",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.398426,
+          -7.790239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-pleret-potorono",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Pleret Potorono",
+        "alamat": "Jl. Pleret KM 1.5, Banjardadap, Potorono, Banguntapan",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.41168,
+          -7.838557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-pleret-kauman",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Pleret Kauman",
+        "alamat": "Jl. Pleret, Kauman, Pleret",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.407427,
+          -7.866956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-jetis",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Jetis",
+        "alamat": "Jl. Raya Karang Pakis, Jetis",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.350955,
+          -7.926408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-wates-kota",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Wates Kota",
+        "alamat": "Jl. Kolonel Sugiono No. 30, Kedungdowo, Wates",
+        "kabupaten": "Kabupaten Kulon Progo",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.157141,
+          -7.865748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-temon",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Temon",
+        "alamat": "Jl. Wates - Purworejo KM 11, Kaliwangan, Temon Kulon, Temon",
+        "kabupaten": "Kabupaten Kulon Progo",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.07271,
+          -7.886374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-nanggulan",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Nanggulan",
+        "alamat": "Jl. Sentolo - Nanggulan, Jatisarono, Nanggulan",
+        "kabupaten": "Kabupaten Kulon Progo",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.209354,
+          -7.763784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-sentolo",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Sentolo",
+        "alamat": "Jl. Jogja - Wates, Banguncipto, Sentolo",
+        "kabupaten": "Kabupaten Kulon Progo",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.226361,
+          -7.815364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-karangmojo",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Karangmojo",
+        "alamat": "Jl. Karangmojo - Wonosari, Plumbungan, Gedangrejo, Karangmojo",
+        "kabupaten": "Kabupaten Gunungkidul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.693703,
+          -7.953812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-playen",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Playen",
+        "alamat": "Jl. Manthous, Ngawu, Playen",
+        "kabupaten": "Kabupaten Gunungkidul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.58384,
+          -7.948109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-mulo",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Mulo",
+        "alamat": "Jl. Baron KM 8, Mulo, Wonosari",
+        "kabupaten": "Kabupaten Gunungkidul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.584613,
+          -8.034601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-rocket-chicken-wonosari-kota",
+        "brand": "Rocket Chicken",
+        "nama": "Rocket Chicken Wonosari Kota",
+        "alamat": "Jl. Kasatrian, Wonosari",
+        "kabupaten": "Kabupaten Gunungkidul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.597723,
+          -7.960293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-taman-siswa",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Taman Siswa",
+        "alamat": "Jl. Taman Siswa No. 712, Wirogunan, Mergangsan",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37619,
+          -7.815723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-glagahsari",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Glagahsari",
+        "alamat": "Jl. Glagahsari No. 35, Warungboto, Umbulharjo",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3877,
+          -7.809726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-prawirotaman",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Prawirotaman",
+        "alamat": "Jl. Parangtritis No. 115A, Brontokusuman, Mergangsan",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.373397,
+          -7.817714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-tegalrejo",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Tegalrejo",
+        "alamat": "Jl. Kyai Mojo, Tegalrejo",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.357183,
+          -7.782656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-ngampilan",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Ngampilan",
+        "alamat": "Jl. Letjen Suprapto, Ngampilan",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.35749,
+          -7.790878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-monjali",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Monjali",
+        "alamat": "Jl. Monjali No. 106, Sinduadi, Mlati",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.369529,
+          -7.760113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-pelemgurih",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Pelemgurih",
+        "alamat": "Jl. Wates KM 4, Pelemgurih, Banyuraden, Gamping",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.329221,
+          -7.800458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-demangan-baru",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Demangan Baru",
+        "alamat": "Jl. Demangan Baru No. 23, Caturtunggal, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.39245,
+          -7.779456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-gejayan",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Gejayan",
+        "alamat": "Jl. Affandi No. 40A, Caturtunggal, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.392304,
+          -7.765854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-dayu",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Dayu",
+        "alamat": "Jl. Kaliurang, Dayu, Sinduharjo, Ngaglik",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.392066,
+          -7.729851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-jakal-km-13-5",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Jakal KM 13.5",
+        "alamat": "Jl. Kaliurang KM 13.5, Umbulmartani, Ngaglik",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.418235,
+          -7.679941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-pringwulung",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Pringwulung",
+        "alamat": "Jl. Selokan Mataram, Pringwulung, Condongcatur, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.396676,
+          -7.771121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-wahid-hasyim",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Wahid Hasyim",
+        "alamat": "Jl. Wahid Hasyim No. 21, Pringgolayan, Condongcatur, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.402164,
+          -7.768929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-gowok",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Gowok",
+        "alamat": "Jl. Ambar Asri No. 312, Gowok, Caturtunggal, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.39968,
+          -7.785497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-babarsari",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Babarsari",
+        "alamat": "Jl. Babarsari, Caturtunggal, Depok",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.414913,
+          -7.771169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-gito-gati",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Gito Gati",
+        "alamat": "Jl. Gito Gati No. 102, Tridadi, Sleman",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.362317,
+          -7.721202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-pakem",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Pakem",
+        "alamat": "Jl. Kaliurang, Sanggrahan, Pakembinangun, Pakem",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.419539,
+          -7.667185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-godean",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Godean",
+        "alamat": "Jl. Godean KM 6.5, Bantulan, Sidoarum, Gamping",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.324812,
+          -7.775469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-pandowoharjo",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Pandowoharjo",
+        "alamat": "Jl. Noto Sukardjo, Pandowoharjo, Sleman",
+        "kabupaten": "Kabupaten Sleman",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.366673,
+          -7.700728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-bantul-km-10",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Bantul KM 10",
+        "alamat": "Jl. Bantul KM 10, Pendowoharjo, Sewon",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.337029,
+          -7.87085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-parangtritis-km-6-5",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Parangtritis KM 6.5",
+        "alamat": "Jl. Parangtritis KM 6.5, Panggungharjo, Sewon",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3607,
+          -7.84602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-pleret-km-4",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Pleret KM 4",
+        "alamat": "Jl. Pleret KM 4, Jambidan, Banguntapan",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.412104,
+          -7.846341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-srandakan",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Srandakan",
+        "alamat": "Jl. Srandakan No. 40, Trimurti, Srandakan",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.246133,
+          -7.938658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-ngoto",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Ngoto",
+        "alamat": "Jl. Imogiri Barat KM 5, Ngoto, Bangunharjo, Sewon",
+        "kabupaten": "Kabupaten Bantul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.374194,
+          -7.84118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-mondorakan",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Mondorakan",
+        "alamat": "Jl. Mondorakan, Bodon, Jagalan, Banguntapan",
+        "kabupaten": "Kota Yogyakarta",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Nominatim)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.397475,
+          -7.827369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-wates",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Wates",
+        "alamat": "Jl. Tentara Pelajar, Wates",
+        "kabupaten": "Kabupaten Kulon Progo",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.148768,
+          -7.858976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-bendungan",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Bendungan",
+        "alamat": "Jl. KH. Wahid Hasyim No. 19, Bendungan, Wates",
+        "kabupaten": "Kabupaten Kulon Progo",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.14836,
+          -7.867236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-wonosari-1",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Wonosari 1",
+        "alamat": "Jl. KH. Agus Salim No. 1, Kepek, Wonosari",
+        "kabupaten": "Kabupaten Gunungkidul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.592838,
+          -7.957649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cur-olive-fried-chicken-wonosari-2",
+        "brand": "Olive Fried Chicken",
+        "nama": "Olive Fried Chicken Wonosari 2",
+        "alamat": "Jl. Mgr. Soegiyopranoto, Baleharjo, Wonosari",
+        "kabupaten": "Kabupaten Gunungkidul",
+        "jam_buka": "09:00 - 21:00",
+        "sumber": "Kurasi Web + Geocoding OSM (Photon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.605778,
+          -7.970437
+        ]
+      }
     }
   ]
 }
