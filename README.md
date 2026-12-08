@@ -2,11 +2,6 @@
 
 Aplikasi web geospasial untuk pencarian gerai **Rocket Chicken** dan **Olive Fried Chicken** terdekat di seluruh wilayah **Daerah Istimewa Yogyakarta (DIY)** beserta analisis keruangan untuk pemetaan zona persaingan dan *blank spot*.
 
-## Anggota Kelompok
-1. Muhammad Garnida Barreta Novianto (123240230)
-2. Kevin Prasetya (123240231)
-3. Candra Aji Ramadhan (123240250)
-
 ## Fitur Utama
 
 ### 1. Mode Konsumen — Location-Based Service (LBS)
