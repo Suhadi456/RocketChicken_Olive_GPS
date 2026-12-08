@@ -17,5 +17,6 @@ export const BRAND_CONFIG = {
 };
 
 export const OSRM_BASE = 'https://router.project-osrm.org';
-export const MAX_OSRM_CANDIDATES = 10;
+export const MAX_OSRM_CANDIDATES = 45;
 export const FALLBACK_SPEED_KMH = 30;
+export const ROAD_DETOUR_FACTOR = 1.25;

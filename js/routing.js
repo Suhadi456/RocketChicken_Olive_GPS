@@ -1,9 +1,9 @@
-import { FALLBACK_SPEED_KMH, OSRM_BASE } from './config.js';
+import { FALLBACK_SPEED_KMH, OSRM_BASE, ROAD_DETOUR_FACTOR } from './config.js';
 import { haversineKm } from './geo.js';
 
 /**
  * Enrich candidate outlets with actual driving distance (km) and duration (min)
- * in a single OSRM Table API call, with automatic Haversine fallback.
+ * in a single OSRM Table API call, with automatic Haversine detour fallback.
  */
 export async function enrichDrivingDistances(origin, candidates) {
   if (!candidates.length) return [];
@@ -24,17 +24,28 @@ export async function enrichDrivingDistances(origin, candidates) {
     return candidates.map((c, idx) => {
       const m = distances[idx + 1];
       const sec = durations[idx + 1];
-      const roadKm = typeof m === 'number' ? m / 1000 : c.straightKm;
-      const etaMin = typeof sec === 'number' ? Math.max(1, Math.round(sec / 60)) : Math.max(1, Math.round((roadKm / FALLBACK_SPEED_KMH) * 60));
-      return { ...c, distanceKm: roadKm, etaMin, distanceSource: 'OSRM' };
+      const roadKm = typeof m === 'number' ? m / 1000 : c.straightKm * ROAD_DETOUR_FACTOR;
+      const etaMin =
+        typeof sec === 'number'
+          ? Math.max(1, Math.round(sec / 60))
+          : Math.max(1, Math.round((roadKm / FALLBACK_SPEED_KMH) * 60));
+      return {
+        ...c,
+        distanceKm: roadKm,
+        etaMin,
+        distanceSource: typeof m === 'number' ? 'OSRM' : 'Estimasi (Fallback)',
+      };
     });
   } catch {
-    return candidates.map((c) => ({
-      ...c,
-      distanceKm: c.straightKm,
-      etaMin: Math.max(1, Math.round((c.straightKm / FALLBACK_SPEED_KMH) * 60)),
-      distanceSource: 'Haversine (Fallback)',
-    }));
+    return candidates.map((c) => {
+      const estRoadKm = c.straightKm * ROAD_DETOUR_FACTOR;
+      return {
+        ...c,
+        distanceKm: estRoadKm,
+        etaMin: Math.max(1, Math.round((estRoadKm / FALLBACK_SPEED_KMH) * 60)),
+        distanceSource: 'Estimasi (Fallback)',
+      };
+    });
   }
 }
 
@@ -73,6 +84,7 @@ export async function fetchRoute(origin, destLat, destLng) {
     };
   } catch {
     const straightKm = haversineKm(origin.lat, origin.lng, destLat, destLng);
+    const estRoadKm = straightKm * ROAD_DETOUR_FACTOR;
     return {
       geometry: {
         type: 'LineString',
@@ -81,9 +93,9 @@ export async function fetchRoute(origin, destLat, destLng) {
           [destLng, destLat],
         ],
       },
-      distanceKm: straightKm,
-      durationMin: Math.max(1, Math.round((straightKm / FALLBACK_SPEED_KMH) * 60)),
-      steps: ['Server rute OSRM sedang sibuk. Menampilkan garis lurus estimasi dan silakan buka Google Maps untuk navigasi detail.'],
+      distanceKm: estRoadKm,
+      durationMin: Math.max(1, Math.round((estRoadKm / FALLBACK_SPEED_KMH) * 60)),
+      steps: ['Server rute OSRM sedang sibuk. Menampilkan garis lurus estimasi (faktor kelokan jalan 1,25x) dan silakan buka Google Maps untuk navigasi detail.'],
       isFallback: true,
     };
   }

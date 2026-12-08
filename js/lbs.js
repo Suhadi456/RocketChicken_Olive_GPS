@@ -2,7 +2,7 @@ import { BRAND_CONFIG, MAX_OSRM_CANDIDATES } from './config.js';
 import { buildGoogleMapsUrl, formatDistanceKm, haversineKm } from './geo.js';
 import { enrichDrivingDistances, fetchRoute } from './routing.js';
 
-export function createLbsController(map, outlets, { onStatus, getUserLocation }) {
+export function createLbsController(map, outlets, { onStatus, getUserLocation, onRequestLbsMode }) {
   const clusterLayer = L.markerClusterGroup({
     maxClusterRadius: 42,
     spiderfyOnMaxZoom: true,
@@ -17,6 +17,9 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation })
   let searchRadiusKm = 5;
   let selectedOutletId = null;
   let activeResults = [];
+  let isLbsVisible = true;
+  let nearestRequestId = 0;
+  let routeRequestId = 0;
 
   function escapeHtml(str) {
     return String(str ?? '')
@@ -31,7 +34,7 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation })
     markerById.clear();
 
     const visible =
-      brandFilter === 'ALL'
+      !isLbsVisible || brandFilter === 'ALL'
         ? outlets
         : outlets.filter((o) => o.brand === brandFilter);
 
@@ -78,6 +81,9 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation })
       </div>
     `;
     wrap.querySelector('.popup-route-btn').addEventListener('click', () => {
+      if (!isLbsVisible && typeof onRequestLbsMode === 'function') {
+        onRequestLbsMode();
+      }
       routeToOutlet(outlet);
     });
     return wrap;
@@ -102,16 +108,22 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation })
         ? outlets
         : outlets.filter((o) => o.brand === brandFilter);
 
-    const ranked = filtered
+    const withStraight = filtered
       .map((o) => ({
         ...o,
         straightKm: haversineKm(userLoc.lat, userLoc.lng, o.lat, o.lng),
       }))
-      .sort((a, b) => a.straightKm - b.straightKm)
-      .slice(0, MAX_OSRM_CANDIDATES);
+      .sort((a, b) => a.straightKm - b.straightKm);
 
+    const inEnvelope = withStraight
+      .filter((o) => o.straightKm <= searchRadiusKm * 1.35)
+      .slice(0, MAX_OSRM_CANDIDATES);
+    const ranked = inEnvelope.length > 0 ? inEnvelope : withStraight.slice(0, Math.min(5, MAX_OSRM_CANDIDATES));
+
+    const reqId = ++nearestRequestId;
     onStatus('Menghitung jarak tempuh rute jalan (OSRM)...', 'info');
     const enriched = await enrichDrivingDistances(userLoc, ranked);
+    if (reqId !== nearestRequestId) return;
     enriched.sort((a, b) => a.distanceKm - b.distanceKm);
 
     const insideRadius = enriched.filter((o) => o.distanceKm <= searchRadiusKm);
@@ -178,11 +190,13 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation })
       return;
     }
 
+    const reqId = ++routeRequestId;
     selectedOutletId = outlet.id;
     renderStoreList(userLoc);
     onStatus(`Menghitung rute ke ${outlet.nama}...`, 'info');
 
     const route = await fetchRoute(userLoc, outlet.lat, outlet.lng);
+    if (reqId !== routeRequestId) return;
     routeLayer.clearLayers();
 
     const line = L.geoJSON(route.geometry, {
@@ -221,6 +235,7 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation })
   }
 
   function clearRoute() {
+    routeRequestId += 1;
     routeLayer.clearLayers();
     selectedOutletId = null;
     const panel = document.getElementById('routePanel');
@@ -230,6 +245,8 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation })
   }
 
   function setVisible(visible) {
+    isLbsVisible = visible;
+    renderOutletMarkers();
     if (visible) {
       if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
       if (!map.hasLayer(routeLayer)) map.addLayer(routeLayer);

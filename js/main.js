@@ -65,6 +65,7 @@ async function init() {
   lbs = createLbsController(map, outlets, {
     onStatus: setStatus,
     getUserLocation: gps.getLocation,
+    onRequestLbsMode: () => switchMode('lbs'),
   });
 
   geoint = createGeointController(map, outlets, boundariesFc);
@@ -92,6 +93,7 @@ async function init() {
     geoint.setActive(isGeoint);
 
     if (isGeoint) {
+      gps.disableManualMode();
       map.fitBounds(geoint.boundaryLayer.getBounds(), { padding: [20, 20] });
       setStatus('Mode GEOINT aktif: menampilkan heatmap, buffer jangkauan & blank spot DIY.', 'info');
     } else {

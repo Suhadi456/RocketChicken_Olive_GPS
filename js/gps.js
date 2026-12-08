@@ -1,9 +1,12 @@
+import { haversineKm } from './geo.js';
+
 export function createGpsController(map, { onLocation, onStatus }) {
   let userMarker = null;
   let watchId = null;
   let manualMode = false;
   let userMovedMap = false;
   let lastLocation = null;
+  let lastGpsLocation = null;
 
   map.on('dragstart zoomstart', () => {
     userMovedMap = true;
@@ -45,6 +48,7 @@ export function createGpsController(map, { onLocation, onStatus }) {
       navigator.geolocation.clearWatch(watchId);
       watchId = null;
     }
+    lastGpsLocation = null;
   }
 
   function startGps() {
@@ -59,7 +63,15 @@ export function createGpsController(map, { onLocation, onStatus }) {
 
     watchId = navigator.geolocation.watchPosition(
       (pos) => {
-        setLocation(pos.coords.latitude, pos.coords.longitude, 'GPS Real-time');
+        const lat = pos.coords.latitude;
+        const lng = pos.coords.longitude;
+        if (lastGpsLocation && haversineKm(lastGpsLocation.lat, lastGpsLocation.lng, lat, lng) < 0.03) {
+          lastLocation = { lat, lng };
+          renderUserMarker(lat, lng);
+          return;
+        }
+        lastGpsLocation = { lat, lng };
+        setLocation(lat, lng, 'GPS Real-time');
       },
       (err) => {
         const msg =
@@ -105,6 +117,7 @@ export function createGpsController(map, { onLocation, onStatus }) {
   return {
     startGps,
     toggleManualMode: () => setManualMode(!manualMode),
+    disableManualMode: () => setManualMode(false),
     recenter,
     getLocation: () => lastLocation,
     setLocation,

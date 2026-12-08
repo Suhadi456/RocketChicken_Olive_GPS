@@ -1,7 +1,8 @@
 # ChickenSpot DIY — LBS & Geospatial Intelligence (GEOINT)
 
 Aplikasi web geospasial untuk pencarian gerai **Rocket Chicken** dan **Olive Fried Chicken** terdekat di seluruh wilayah **Daerah Istimewa Yogyakarta (DIY)** beserta analisis keruangan untuk pemetaan zona persaingan dan *blank spot*.
-Link deploy : https://suhadi456.github.io/RocketChicken_Olive_GPS/map.html
+
+**Link Deploy:** https://suhadi456.github.io/RocketChicken_Olive_GPS/map.html
 
 ## Fitur Utama
 
