@@ -826,3 +826,7 @@ input[type="range"] {
     animation: none !important;
   }
 }
+
+.leaflet-container path.leaflet-interactive:focus {
+  outline: none;
+}

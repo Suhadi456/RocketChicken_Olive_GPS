@@ -116,9 +116,9 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation, o
       .sort((a, b) => a.straightKm - b.straightKm);
 
     const inEnvelope = withStraight
-      .filter((o) => o.straightKm <= searchRadiusKm * 1.35)
+      .filter((o) => o.straightKm <= searchRadiusKm)
       .slice(0, MAX_OSRM_CANDIDATES);
-    const ranked = inEnvelope.length > 0 ? inEnvelope : withStraight.slice(0, Math.min(5, MAX_OSRM_CANDIDATES));
+    const ranked = inEnvelope.length > 0 ? inEnvelope : withStraight.slice(0, 5);
 
     const reqId = ++nearestRequestId;
     onStatus('Menghitung jarak tempuh rute jalan (OSRM)...', 'info');
@@ -126,7 +126,7 @@ export function createLbsController(map, outlets, { onStatus, getUserLocation, o
     if (reqId !== nearestRequestId) return;
     enriched.sort((a, b) => a.distanceKm - b.distanceKm);
 
-    const insideRadius = enriched.filter((o) => o.distanceKm <= searchRadiusKm);
+    const insideRadius = enriched.filter((o) => o.straightKm <= searchRadiusKm);
     if (insideRadius.length > 0) {
       activeResults = insideRadius;
       onStatus(
